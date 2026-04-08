@@ -1,0 +1,35 @@
+﻿python : Traceback (most 
+recent call last):
+At line:1 char:1
++ python -c "
++ ~~~~~~~~~~~
+    + CategoryInfo       
+       : NotSpecified:   
+  (Traceback (most rec   
+ ent call last)::Stri    
+ng) [], RemoteExcept    
+ion
+    + FullyQualifiedErro 
+   rId : NativeCommandE  
+  rror
+ 
+  File "<string>", line 
+12, in <module>
+    bal = client.get_bala
+nce_allowance()
+  File "C:\Users\User\App
+Data\Roaming\Python\Pytho
+n313\site-packages\py_clo
+b_client\client.py", 
+line 939, in 
+get_balance_allowance
+    if 
+params.signature_type == 
+-1:
+       
+^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 
+'NoneType' object has no 
+attribute 
+'signature_type'
+Checking current balance & allowance...

@@ -1,0 +1,17 @@
+﻿--------------------------------------------------
+POLYREC CONNECTION & BALANCE VERIFICATION
+--------------------------------------------------
+Wallet      : 0xb6ACE961639ac2fe7F10eE2f6a97140b565E0d1f
+Config Bal : $19.79
+
+[1/3] Checking Polygon RPC Connectivity...
+Failed to connect to RPC: HTTP Error 401: Unauthorized
+Γ¥î RPC connection failed. Check your config.json RPC URL.
+
+[2/3] Checking Polymarket API Health...
+Γ¥î Polymarket CLOB API appears to be OFFLINE or unreachable.
+
+[3/3] Checking Credentials...
+ΓÜá∩╕Å  Missing or default keys found in .env: POLY_API_KEY, POLY_API_SECRET, POLY_API_PASSPHRASE, ANTHROPIC_API_KEY
+   Please populate your .env file with real credentials to trade.
+--------------------------------------------------

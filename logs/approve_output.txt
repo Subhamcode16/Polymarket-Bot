@@ -1,0 +1,45 @@
+﻿ΓÜá∩╕Å   https://polygon-rpc.com/ ΓÇö 401 Client Error: Unauthorized for url: https://polygon-rpc.com/
+ΓÜá∩╕Å   https://rpc.ankr.com/polygon ΓÇö {'code': -32000, 'message': 'Unauthorized: You must authenticate your request with an API key. Create an account on https://www.ankr.com/rpc/ and generate your personal API key for free.'}
+ΓÜá∩╕Å   https://polygon.llamarpc.com ΓÇö HTTPSConnectionPool(host='polygon.llamarpc.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='polygon.llamarpc.com', port=443): Failed to resolve 'polygon.llamarpc.com' ([Errno 11001] getaddrinfo failed)"))
+Γ£à  Connected ΓåÆ https://polygon-bor-rpc.publicnode.com  (block #85,238,410)
+
+ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
+  Wallet  : 0xF873EA5d749E6474a448AE096118cC6D39EB3aFE
+  USDC    : $0.00
+  MATIC   : 0.000000  (need ~0.002 for 3 txns)
+ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
+
+ΓÜá∩╕Å   Low MATIC balance ΓÇö approval txs may fail for insufficient gas.
+ΓÜá∩╕Å   EIP-1559 block 'latest' failed: The field extraData is 430 bytes, but should be 32. It is quite likely that you are connected to a POA chain. Refer to http://web3py.readthedocs.io/en/stable/middleware.html#proof-of-authority for more details. The full extraData is: HexBytes('0xd78301100883626f7288676f312e32362e31856c696e75780000000000000000f9014a80f90146c0c0c0c0c103c0c0c106c107c108c109c0c10ac10cc10cc0c10dc110c111c112c113c20e14c105c115c117c118c119c11ac11bc11cc116c11ec10bc120c121c122c123c124c125c126c127c128c129c12ac12bc12cc0c12dc12fc130c131c132c133c134c135c136c137c138c22e39c13ac13bc13cc13dc13ec13fc140c21f41c142c143c144c145c146c147c148c149c14ac14bc14cc14dc14ec14fc150c151c0c152c147c154c156c157c158c159c15ac15bc2555cc15dc15ec15fc160c161c162c163c164c165c166c167c168c169c16ac16bc16cc16dc16ec16fc170c171c172c173c174c175c176c177c178c179c179c0c11dc0c143c0c28180c17dc28182c178c17bc17fc11cc0c57a81868187c28184c481858189c0c2818bc2818ac2818dc2818ec28190c481898191c28192c28193c0c28194c4818d8196c28189c0c28197c2819a07570e82d516b3bcd9ca1299c1c2fe17de8721e14d3c6fff7fad2c5bcbe5b2d35ae76d1b0a470c6d0a8f267f55abf14eb2bf17bb50b15712333876062d08bd4c01')
+ΓÜá∩╕Å   EIP-1559 block 'pending' failed: The field extraData is 100 bytes, but should be 32. It is quite likely that you are connected to a POA chain. Refer to http://web3py.readthedocs.io/en/stable/middleware.html#proof-of-authority for more details. The full extraData is: HexBytes('0xd78301100883626f7288676f312e32362e31856c696e75780000000000000000c280c00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000')
+ΓÜá∩╕Å   Using legacy gasPrice fallback: 80 gwei
+
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Contract : CTF Exchange
+  Address  : 0x4bFb41d5B3570DeFd03C39a9A4D8dE6Bd8B8982E
+  Current allowance : $0.00
+  Nonce    : 0
+ΓÅ│  Approving MAX_UINT256 ΓÇª
+Γ¥î  Error approving CTF Exchange: {'code': -32000, 'message': 'insufficient funds for gas * price + value: balance 0, tx cost 9600000000000000, overshot 9600000000000000'}
+
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Contract : Neg Risk CTF Exchange
+  Address  : 0xC5d563A36AE78145C45a50134d48A1215220f80a
+  Current allowance : $0.00
+  Nonce    : 0
+ΓÅ│  Approving MAX_UINT256 ΓÇª
+Γ¥î  Error approving Neg Risk CTF Exchange: {'code': -32000, 'message': 'insufficient funds for gas * price + value: balance 0, tx cost 9600000000000000, overshot 9600000000000000'}
+
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Contract : Neg Risk Adapter
+  Address  : 0xd91E80cF2E7be2e162c6513ceD06f1dD0dA35296
+  Current allowance : $0.00
+  Nonce    : 0
+ΓÅ│  Approving MAX_UINT256 ΓÇª
+Γ¥î  Error approving Neg Risk Adapter: {'code': -32000, 'message': 'insufficient funds for gas * price + value: balance 0, tx cost 9600000000000000, overshot 9600000000000000'}
+
+ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
+  Γ£à Approved : 0 / 3
+  Γ¥î Failed   : 3 ΓÇö check errors above
+ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
+

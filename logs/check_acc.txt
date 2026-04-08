@@ -1,0 +1,10 @@
+﻿=== CLOB ACCOUNT DIAGNOSTICS ===
+
+EOA address       : 0xE359E7daeB2D1B039794eB42c56D88A97A1ED9A8
+Open orders       : 0
+Recent trades     : 0
+get_balance error : 'ClobClient' object has no attribute 'get_balance'
+Client funder     : N/A
+Client key attr   : N/A
+Client gamer_tag  : N/A
+balance-allowance error: HTTP Error 401: Unauthorized

@@ -1,0 +1,29 @@
+# Environment & Secrets
+.env
+*.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Logs & Data
+*.log
+debug_agent.log
+polyrec_bot.log
+
+# Database
+calibration.db
+
+# Bot state files
+BOT_PAUSED.flag
+bot.pid
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,52 @@
+﻿python : Traceback (most 
+recent call last):
+At line:1 char:1
++ python -c "
++ ~~~~~~~~~~~
+    + CategoryInfo       
+       : NotSpecified:   
+  (Traceback (most rec   
+ ent call last)::Stri    
+ng) [], RemoteExcept    
+ion
+    + FullyQualifiedErro 
+   rId : NativeCommandE  
+  rror
+ 
+  File "<string>", line 
+17, in <module>
+    result = 
+client.get_orders()
+  File "C:\Users\User\App
+Data\Roaming\Python\Pytho
+n313\site-packages\py_clo
+b_client\client.py", 
+line 765, in get_orders
+    response = get(url, 
+headers=headers)
+  File "C:\Users\User\App
+Data\Roaming\Python\Pytho
+n313\site-packages\py_clo
+b_client\http_helpers\hel
+pers.py", line 73, in get
+    return 
+request(endpoint, GET, 
+headers, data)
+  File "C:\Users\User\App
+Data\Roaming\Python\Pytho
+n313\site-packages\py_clo
+b_client\http_helpers\hel
+pers.py", line 57, in 
+request
+    raise 
+PolyApiException(resp)
+py_clob_client.exceptions
+.PolyApiException: PolyAp
+iException[status_code=40
+1, 
+error_message={'error': 
+'Unauthorized/Invalid 
+api key'}]
+KEY: 019d69b0-8561-785b-a...
+PK : c366ffeae4...
+Testing L2 auth...

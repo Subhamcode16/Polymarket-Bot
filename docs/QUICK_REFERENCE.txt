@@ -1,0 +1,119 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                    POLYREC ALERT SYSTEM - QUICK REFERENCE                  ║
+║                                                                              ║
+║                         Setup: ./setup_telegram.sh                          ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+📍 LOCATION:
+   /home/node/.openclaw/workspace/projects/polymarket-trading/
+
+🚀 START EVERYTHING:
+   ./bot_control.sh start              # Start trading bot
+   ./bot_control.sh monitor-start      # Start monitoring + alerts
+
+✅ CHECK STATUS:
+   ./bot_control.sh status             # Is bot running?
+   ./bot_control.sh monitor-status     # Is monitor running?
+
+📊 VIEW LOGS:
+   ./bot_control.sh logs               # Watch trading logs live
+   tail -f polyrec_monitor.log         # Watch monitor logs
+
+🛑 STOP EVERYTHING:
+   ./bot_control.sh stop               # Stop bot
+   ./bot_control.sh monitor-stop       # Stop monitor
+
+🔄 RESTART:
+   ./bot_control.sh restart            # Restart bot
+   ./bot_control.sh monitor-stop && ./bot_control.sh monitor-start
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                         TELEGRAM ALERTS YOU'LL RECEIVE                     ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+1. ✅ MARKETS DETECTED
+   When trading conditions are met
+   → Bot begins executing trades
+
+2. 💰 TRADE EXECUTED
+   Every order placed
+   → Confirmation with timestamp
+
+3. ⚠️ PAUSE WARNING (after 20 min no-markets)
+   Alert before bot pauses
+   → Chance to intervene
+
+4. 🔧 BOT PAUSED + STRATEGIES (after 30 min no-markets)
+   Bot paused automatically
+   → Recommended improvements provided
+   → Restart when ready: ./bot_control.sh start
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                         WATCHDOG THRESHOLDS                                ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+⏳ 20 minutes no-markets  → Warning alert sent
+⏸️  30 minutes no-markets  → Bot paused automatically + strategies
+
+Edit polyrec_monitor.py to change timeouts:
+   NO_MARKETS_TIMEOUT_MINUTES = 30    # Pause after N minutes
+   MARKET_DETECTION_TIMEOUT = 60      # Check every N seconds
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                         FIRST-TIME SETUP                                   ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+Step 1: Setup Telegram (one-time, 5 minutes)
+   cd /home/node/.openclaw/workspace/projects/polymarket-trading
+   ./setup_telegram.sh
+   
+   Prompts you for:
+   - Telegram Bot Token (from @BotFather)
+   - Your Chat ID (from getUpdates API)
+
+Step 2: Start bot + monitor
+   ./bot_control.sh start
+   ./bot_control.sh monitor-start
+
+Step 3: Watch for alerts on Telegram
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                         IMPORTANT COMMANDS                                 ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+Trading Bot:
+   ./bot_control.sh {start|stop|restart|status|logs}
+
+Monitor (Alerts):
+   ./bot_control.sh {monitor-start|monitor-stop|monitor-status}
+
+Setup:
+   ./setup_telegram.sh
+
+State Files:
+   .monitor_state.json     ← Persistent alert state
+   polyrec_real_live.log   ← Trading activity
+   polyrec_monitor.log     ← Monitor activity
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                         NEED HELP?                                         ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+Full documentation:
+   cat ALERT_SYSTEM_SETUP.md        # Setup guide
+   cat MONITOR_README.md             # Technical details
+
+Check monitor is running:
+   ./bot_control.sh monitor-status
+
+View all recent alerts in log:
+   tail -50 polyrec_monitor.log
+
+Restart everything:
+   ./bot_control.sh stop
+   ./bot_control.sh monitor-stop
+   sleep 2
+   ./bot_control.sh start
+   ./bot_control.sh monitor-start
+
+═══════════════════════════════════════════════════════════════════════════════

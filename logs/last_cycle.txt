@@ -1,0 +1,60 @@
+﻿2026-04-08 02:04:58,989 - [POLYREC_V2] - INFO - ðŸ“ˆ Fetching CURRENT niche markets via Gamma API...
+2026-04-08 02:05:01,022 - [POLYREC_V2] - INFO - âœ… 17 current niche markets found (2026+ | >$1k 24h).
+2026-04-08 02:05:01,026 - [POLYREC_V2] - INFO - ðŸ“Š Calibration â€” Accuracy (last 10): 70.0% | Multiplier: 1.0x | Total: 51 / Resolved: 0
+2026-04-08 02:05:01,026 - [POLYREC_V2] - INFO - ðŸ” [99,893] CDC issues Level 3 warning by December 31?
+2026-04-08 02:05:04,249 - [POLYREC_V2] - INFO -    â†’ YES | Materiality: 0.50 | The news regarding Iranian hackers targeting American critical infrastructure is the most relevant piece of information. This poses a potential threat to public health and safety, which could prompt the CDC to issue a Level 3 travel warning or other warnings. The other news items are largely unrelated. The rise in Bitcoin's value is probably unrelated and may be a positive indicator of the market confidence.
+2026-04-08 02:05:04,250 - [POLYREC_V2] - INFO - ðŸ” [998,866] Will Crude Oil (CL) hit (HIGH) $150 by end of June?
+2026-04-08 02:05:06,902 - [POLYREC_V2] - INFO -    â†’ YES | Materiality: 0.60 | The news about Iranian hackers targeting American critical infrastructure is highly relevant. Such attacks could disrupt oil production, refining, or transportation, leading to supply shocks and potentially driving oil prices up significantly. The potential for disruption warrants a higher probability of the market hitting $150. Other news items are immaterial, as they are not directly related to crude oil prices.
+2026-04-08 02:05:06,902 - [POLYREC_V2] - INFO -    ðŸ’¸ LIVE SIGNAL: Placing YES $5.00
+2026-04-08 02:05:07,570 - [POLYREC_V2] - INFO -    âœ… Token verified on CLOB: ...09389532
+2026-04-08 02:05:07,571 - [POLYREC_V2] - INFO - ðŸ’¸ [LIVE] Executing BUY order: token ...09389532 | Size $5.00
+2026-04-08 02:05:09,353 - [POLYREC_V2] - ERROR - âŒ Execution Error: PolyApiException[status_code=401, error_message={'error': 'Unauthorized/Invalid api key'}]
+2026-04-08 02:05:09,359 - [POLYREC_V2] - INFO -    ðŸ“ Recorded for calibration: v2_1775594109_1494702
+2026-04-08 02:05:09,360 - [POLYREC_V2] - INFO - ðŸ” [99,773] Will MrBeast's next video get less than 60 million views on week 1?
+2026-04-08 02:05:11,683 - [POLYREC_V2] - INFO -    â†’ NEUTRAL | Materiality: 0.10 | The provided news articles cover a wide range of topics, including international relations, technology, business, and sports. None of these topics directly relate to MrBeast's content or audience. Therefore, the news has a negligible impact on the likelihood of his video reaching less than 60 million views.
+2026-04-08 02:05:11,684 - [POLYREC_V2] - INFO - ðŸ” [997,561] Will 9 Fed rate cuts happen in 2026?
+2026-04-08 02:05:14,114 - [POLYREC_V2] - INFO -    â†’ NO | Materiality: 0.50 | The news contains both positive and negative economic indicators, along with geopolitical developments. The Iranian cyber attacks and escalating tensions, along with tariff adjustments, create uncertainty and could lead to risk-off sentiment, potentially delaying rate cuts. Recent strong jobs numbers, however, would make the Fed more comfortable to keep rates higher to fight inflation, counteracting pressures that would lean them towards more rate cuts. The news involving the war in the middle east is the most material, implying geopolitical risk and uncertainty, with potential impacts on the markets. These factors taken together contribute to a slightly more hawkish stance, reducing the likelihood of 9 rate cuts.
+2026-04-08 02:05:14,114 - [POLYREC_V2] - INFO - ðŸ” [997,467] US obtains Iranian enriched uranium by May 31?
+2026-04-08 02:05:17,091 - [POLYREC_V2] - INFO -    â†’ NO | Materiality: 0.50 | The news contains some information that could influence the market but does not overwhelmingly point to an outcome. The report of Iranian hackers targeting American critical infrastructure, the formation of human chains at bridges and power plants in Iran, and the report of a possible deal being reached with Iran all together decrease the probability. On the other hand, reports regarding crypto and business are not relevant to the prediction market. Therefore it decreases the probability.
+2026-04-08 02:05:17,092 - [POLYREC_V2] - INFO - âœ… Cycle complete.
+
+2026-04-08 02:05:17,092 - [POLYREC_V2] - INFO - ðŸ’¤ Sleeping 1 hour before next cycle...
+2026-04-08 02:16:37,334 - [POLYREC_V2] - INFO - âœ… OPENROUTER materiality classifier ready.
+2026-04-08 02:16:37,337 - [POLYREC_V2] - INFO - ðŸ” Initializing Polymarket CLOB Client...
+2026-04-08 02:16:37,351 - [POLYREC_V2] - INFO - âœ… CLOB Client Ready.
+2026-04-08 02:16:37,352 - [POLYREC_V2] - INFO - ============================================================
+2026-04-08 02:16:37,352 - [POLYREC_V2] - INFO - ðŸš€  POLYREC V2 PRODUCTION STARTED â€” LIVE ðŸ’¸
+2026-04-08 02:16:37,352 - [POLYREC_V2] - INFO -     Wallet  : 0xb6ACE961639ac2fe7F10eE2f6a97140b565E0d1f
+2026-04-08 02:16:37,353 - [POLYREC_V2] - INFO -     Capital : $19.79 USDC
+2026-04-08 02:16:37,353 - [POLYREC_V2] - INFO - ============================================================
+2026-04-08 02:16:37,353 - [POLYREC_V2] - INFO - ðŸ¤– Bot running. Claude Debug Agent watches every 6 hours.
+2026-04-08 02:16:37,354 - [POLYREC_V2] - INFO - 
+â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+2026-04-08 02:16:37,356 - [POLYREC_V2] - INFO - ðŸ”„ New cycle at 2026-04-07 20:46:37 UTC
+2026-04-08 02:16:46,068 - [POLYREC_V2] - INFO - ðŸ“° RSS context: 50 headlines loaded.
+2026-04-08 02:16:46,068 - [POLYREC_V2] - INFO - ðŸ“ˆ Fetching CURRENT niche markets via Gamma API...
+2026-04-08 02:16:48,394 - [POLYREC_V2] - INFO - âœ… 15 current niche markets found (2026+ | >$1k 24h).
+2026-04-08 02:16:48,396 - [POLYREC_V2] - INFO - ðŸ“Š Calibration â€” Accuracy (last 10): 70.0% | Multiplier: 1.0x | Total: 52 / Resolved: 0
+2026-04-08 02:16:48,396 - [POLYREC_V2] - INFO - ðŸ” [99,893] CDC issues Level 3 warning by December 31?
+2026-04-08 02:16:52,598 - [POLYREC_V2] - INFO -    â†’ YES | Materiality: 0.40 | The news regarding Iranian hackers targeting American critical infrastructure is the most relevant piece of information. This increases the likelihood of a cybersecurity incident that could prompt a CDC Level 3 warning. The attack on the Israeli consulate could also be seen as an event increasing the risk of heightened tensions. Also news of Trump potentially facing more scrutiny makes the yes outcome slightly more likely.
+2026-04-08 02:16:52,598 - [POLYREC_V2] - INFO - ðŸ” [998,866] Will Crude Oil (CL) hit (HIGH) $150 by end of June?
+2026-04-08 02:16:56,015 - [POLYREC_V2] - INFO -    â†’ YES | Materiality: 0.60 | Several factors in the news point towards a higher likelihood of oil prices reaching $150 by the end of June.  Specifically, the news of Iranian hackers targeting American critical infrastructure is a significant geopolitical risk factor. Such attacks could disrupt oil production, transportation, or refining, leading to supply shocks and price increases. Additionally, the formation of human chains at bridges and power plants in Iran suggests a heightened state of alert or potential conflict, which could further contribute to supply concerns. Furthermore, the news about Trump revamping metal and pharmaceutical tariffs, and the general trend of geopolitical tensions could indirectly contribute to inflationary pressures, including those on energy, potentially pushing prices higher. While the other listed news items have very little impact, the cyberattacks and potential instability in Iran are strongly bullish for oil prices. Finally, while not explicitly mentioned, any developments related to the conflict in the Middle East significantly increase the probability of a supply shock.
+2026-04-08 02:16:56,016 - [POLYREC_V2] - INFO -    ðŸ’¸ LIVE SIGNAL: Placing YES $5.00
+2026-04-08 02:16:57,137 - [POLYREC_V2] - INFO -    âœ… Token verified on CLOB: ...09389532
+2026-04-08 02:16:57,137 - [POLYREC_V2] - INFO - ðŸ’¸ [LIVE] Executing BUY order: token ...09389532 | Size $5.00
+2026-04-08 02:16:59,378 - [POLYREC_V2] - ERROR - âŒ Execution Error: PolyApiException[status_code=401, error_message={'error': 'Unauthorized/Invalid api key'}]
+2026-04-08 02:16:59,393 - [POLYREC_V2] - INFO -    ðŸ“ Recorded for calibration: v2_1775594819_1494702
+2026-04-08 02:16:59,394 - [POLYREC_V2] - INFO - ðŸ” [99,827] Will MrBeast's next video get less than 60 million views on week 1?
+2026-04-08 02:17:04,224 - [POLYREC_V2] - INFO -    â†’ NEUTRAL | Materiality: 0.05 | The provided news primarily covers topics unrelated to MrBeast or general factors that would significantly impact his video views. The Iranian hacking news is unlikely to impact views directly. Economic or political news has a very slight possibility of impacting people's consumption habits, but not reliably. Therefore, the news has a negligible impact on the prediction.
+2026-04-08 02:17:04,225 - [POLYREC_V2] - INFO - ðŸ” [997,763] Will 9 Fed rate cuts happen in 2026?
+2026-04-08 02:17:07,634 - [POLYREC_V2] - INFO -    â†’ NO | Materiality: 0.20 | The recent news contains a mix of economic, geopolitical, and technological developments. The strongest jobs numbers make the Fed's job easier, and this is a sign a more aggressive rate management may be in place. Iranian cyberattacks and global tensions may add to economic uncertainty, which could cause rates to rise. Although strong jobs numbers could increase the likelihood, it appears that, overall, these factors don't strongly support the outcome, and there is more downward risk. Therefore the 'No' outcome is slightly favored.
+2026-04-08 02:17:07,634 - [POLYREC_V2] - INFO - ðŸ” [997,247] US-Iran nuclear deal by June 30?
+2026-04-08 02:17:10,285 - [POLYREC_V2] - INFO -    â†’ NO | Materiality: 0.70 | Several news items strongly suggest increased tensions between the US and Iran. Specific examples include reports of Iranian hacking targeting US critical infrastructure, which would likely increase distrust and make a deal less likely. Additional reporting on Iranians forming human chains at bridges and power plants may signal internal issues that could be a result of external pressures. The rise in Bitcoin values on the news of a potential Iran deal is only indirectly relevant, and doesn't outweigh the negative factors.
+2026-04-08 02:17:10,286 - [POLYREC_V2] - INFO -    ðŸ’¸ LIVE SIGNAL: Placing NO $5.00
+2026-04-08 02:17:11,178 - [POLYREC_V2] - INFO -    âœ… Token verified on CLOB: ...87140267
+2026-04-08 02:17:11,179 - [POLYREC_V2] - INFO - ðŸ’¸ [LIVE] Executing BUY order: token ...87140267 | Size $5.00
+2026-04-08 02:17:13,341 - [POLYREC_V2] - ERROR - âŒ Execution Error: PolyApiException[status_code=401, error_message={'error': 'Unauthorized/Invalid api key'}]
+2026-04-08 02:17:13,346 - [POLYREC_V2] - INFO -    ðŸ“ Recorded for calibration: v2_1775594833_957019
+2026-04-08 02:17:13,347 - [POLYREC_V2] - INFO - âœ… Cycle complete.
+
+2026-04-08 02:17:13,347 - [POLYREC_V2] - INFO - ðŸ’¤ Sleeping 1 hour before next cycle...

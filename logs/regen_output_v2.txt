@@ -1,0 +1,9 @@
+﻿≡ƒôï Using proxy/funder wallet: 0x7f735990a22a80b7cfEbB899D39ac99eAcE9FcBc
+≡ƒöæ Deriving fresh API credentials from private key...
+
+Γ£à SUCCESS ΓÇö Fresh credentials generated:
+   POLY_API_KEY        = 5775c8e1-031c-cbc5-7e39-834fb65e2805
+   POLY_API_SECRET     = oAHZQg6mby-GzEAcVy7NbIGEZfMb8SwgzZI3bNbZ-9o=
+   POLY_API_PASSPHRASE = 1afd076781245145d8beb7dd489e5f13ccc64abacaac79c2b5c9eba62e211457
+
+≡ƒôï Copy the above three values into your .env file and restart the bot.

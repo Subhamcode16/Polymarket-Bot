@@ -1,0 +1,4 @@
+﻿≡ƒöæ Deriving fresh API credentials from private key...
+Γ¥î Failed to derive API key: PolyApiException[status_code=400, error_message={'error': 'Could not derive api key!'}]
+
+≡ƒÆí Tip: Make sure POLY_PRIVATE_KEY is your 64-char hex key (no 0x prefix needed in .env)

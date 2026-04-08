@@ -1,0 +1,6 @@
+﻿Testing with:
+  Signer: ec5a34f1ba...
+  Funder: 0x7f735990a22a80b7cfEbB899D39ac99eAcE9FcBc
+  API Key: 5775c8e1-031c-cbc5-7e39-834fb65e2805
+Attempting to get orders...
+Success! Found 0 orders.

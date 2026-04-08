@@ -1,0 +1,4 @@
+﻿Creating programmatic API key bound to wallet...
+api_key        = 3a753d67-1d86-628c-1d88-b8aaa2bde0e3
+api_secret     = _xE4DHnoPcAA-FpSQ4ks689AlS4lBtDSM57LNLjwvVw=
+api_passphrase = dc602198e2ec0814fccabe0b7ec9f8b2f97503c754de2b00962728c97fe31870

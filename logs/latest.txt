@@ -1,0 +1,40 @@
+﻿2026-04-08 02:17:13,347 - [POLYREC_V2] - INFO - ðŸ’¤ Sleeping 1 hour before next cycle...
+2026-04-08 02:20:01,869 - [POLYREC_V2] - INFO - âœ… OPENROUTER materiality classifier ready.
+2026-04-08 02:20:01,871 - [POLYREC_V2] - INFO - ðŸ” Initializing Polymarket CLOB Client...
+2026-04-08 02:20:01,877 - [POLYREC_V2] - INFO - âœ… CLOB Client Ready.
+2026-04-08 02:20:01,878 - [POLYREC_V2] - INFO - ============================================================
+2026-04-08 02:20:01,878 - [POLYREC_V2] - INFO - ðŸš€  POLYREC V2 PRODUCTION STARTED â€” LIVE ðŸ’¸
+2026-04-08 02:20:01,878 - [POLYREC_V2] - INFO -     Wallet  : 0xb6ACE961639ac2fe7F10eE2f6a97140b565E0d1f
+2026-04-08 02:20:01,878 - [POLYREC_V2] - INFO -     Capital : $19.79 USDC
+2026-04-08 02:20:01,879 - [POLYREC_V2] - INFO - ============================================================
+2026-04-08 02:20:01,879 - [POLYREC_V2] - INFO - ðŸ¤– Bot running. Claude Debug Agent watches every 6 hours.
+2026-04-08 02:20:01,880 - [POLYREC_V2] - INFO - 
+â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+2026-04-08 02:20:01,881 - [POLYREC_V2] - INFO - ðŸ”„ New cycle at 2026-04-07 20:50:01 UTC
+2026-04-08 02:20:09,484 - [POLYREC_V2] - INFO - ðŸ“° RSS context: 50 headlines loaded.
+2026-04-08 02:20:09,484 - [POLYREC_V2] - INFO - ðŸ“ˆ Fetching CURRENT niche markets via Gamma API...
+2026-04-08 02:20:11,747 - [POLYREC_V2] - INFO - âœ… 14 current niche markets found (2026+ | >$1k 24h).
+2026-04-08 02:20:11,749 - [POLYREC_V2] - INFO - ðŸ“Š Calibration â€” Accuracy (last 10): 70.0% | Multiplier: 1.0x | Total: 54 / Resolved: 0
+2026-04-08 02:20:11,750 - [POLYREC_V2] - INFO - ðŸ” [999,745] Will Crude Oil (CL) hit (HIGH) $150 by end of June?
+2026-04-08 02:20:16,470 - [POLYREC_V2] - INFO -    â†’ YES | Materiality: 0.60 | Several news items suggest an increased probability of rising oil prices. The report that Iranian hackers are targeting American critical infrastructure, coupled with the observation of Iranians forming human chains at bridges and power plants creates the potential for a disruption in oil supply and therefore an increase in price. The attack on the Israeli consulate in Istanbul, while not directly related, indicates geopolitical instability, which can also influence oil prices. Overall, the news of cyberattacks and geopolitical tension outweighs the other news about AI development, or crypto which have very limited impact on oil prices.
+2026-04-08 02:20:16,471 - [POLYREC_V2] - INFO -    ðŸ’¸ LIVE SIGNAL: Placing YES $5.00
+2026-04-08 02:20:17,328 - [POLYREC_V2] - INFO -    âœ… Token verified on CLOB: ...09389532
+2026-04-08 02:20:17,329 - [POLYREC_V2] - INFO - ðŸ’¸ [LIVE] Executing BUY order: token ...09389532 | Size $5.00
+2026-04-08 02:20:19,522 - [POLYREC_V2] - ERROR - âŒ Execution Error: PolyApiException[status_code=400, error_message={'error': 'not enough balance / allowance: the balance is not enough -> balance: 0, order amount: 4950000'}]
+2026-04-08 02:20:19,539 - [POLYREC_V2] - INFO -    ðŸ“ Recorded for calibration: v2_1775595019_1494702
+2026-04-08 02:20:19,540 - [POLYREC_V2] - INFO - ðŸ” [99,893] CDC issues Level 3 warning by December 31?
+2026-04-08 02:20:22,532 - [POLYREC_V2] - INFO -    â†’ YES | Materiality: 0.30 | The news regarding Iranian hackers targeting American critical infrastructure is concerning and increases the likelihood of a CDC Level 3 warning. While this news alone doesn't guarantee a warning, it elevates the risk profile significantly. Other news items regarding cybersecurity initiatives and government scrutiny add context but are less directly impactful.
+2026-04-08 02:20:22,533 - [POLYREC_V2] - INFO - ðŸ” [997,763] Will 9 Fed rate cuts happen in 2026?
+2026-04-08 02:20:25,668 - [POLYREC_V2] - INFO -    â†’ NO | Materiality: 0.50 | The recent news contains conflicting signals. The primary factors influencing the likelihood of rate cuts are economic conditions and geopolitical stability. Strong jobs numbers and a balanced labor market (news from April 3rd and 4th) could make the Fed less inclined to cut rates frequently (less likely to have 9 cuts). While the Iranian cyberattacks and related geopolitical tensions (e.g., Iranian human chains at bridges and power plants) could increase the chance of a recession and lead to more rate cuts, these events are not yet escalating to that level. Bitcoin's rise and related crypto news don't directly relate to the 9-rate cut question. The absence of major economic downturn triggers or severe geopolitical crises outweighs the potential for 9 rate cuts.
+2026-04-08 02:20:25,669 - [POLYREC_V2] - INFO - ðŸ” [997,324] US-Iran nuclear deal by June 30?
+2026-04-08 02:20:27,457 - [POLYREC_V2] - INFO -    â†’ NO | Materiality: 0.70 | Several news items signal increasing tension or instability in the context of US-Iran relations, making a nuclear deal less likely. The reports of Iranian hackers targeting U.S. critical infrastructure, along with Iranians forming human chains at bridges and power plants, and the shooting at Israeli consulate in Istanbul contribute to a negative assessment. The rise in Bitcoin's value based on hope for an Iran deal suggests markets are sensitive to this possibility. However, the news about sanctions and investigations involving Trump-linked entities suggests a less likely outcome.
+2026-04-08 02:20:27,458 - [POLYREC_V2] - INFO -    ðŸ’¸ LIVE SIGNAL: Placing NO $5.00
+2026-04-08 02:20:28,180 - [POLYREC_V2] - INFO -    âœ… Token verified on CLOB: ...87140267
+2026-04-08 02:20:28,180 - [POLYREC_V2] - INFO - ðŸ’¸ [LIVE] Executing BUY order: token ...87140267 | Size $5.00
+2026-04-08 02:20:30,191 - [POLYREC_V2] - ERROR - âŒ Execution Error: PolyApiException[status_code=400, error_message={'error': 'not enough balance / allowance: the balance is not enough -> balance: 0, order amount: 4950000'}]
+2026-04-08 02:20:30,206 - [POLYREC_V2] - INFO -    ðŸ“ Recorded for calibration: v2_1775595030_957019
+2026-04-08 02:20:30,206 - [POLYREC_V2] - INFO - ðŸ” [99,721] MegaETH market cap (FDV) >$600M one day after launch?
+2026-04-08 02:20:33,204 - [POLYREC_V2] - INFO -    â†’ NEUTRAL | Materiality: 0.20 | The news is largely unrelated to the success of a new crypto launch. The focus is on geopolitical events, cybersecurity threats, tech developments (AI, chips, foldable phones), and general market trends. Bitcoin's price movements and news about stablecoins and crypto regulations could have a slight positive impact, but the overall influence on a new coin's market cap is likely minimal. The jobs reports and tariff news are not relevant.
+2026-04-08 02:20:33,204 - [POLYREC_V2] - INFO - âœ… Cycle complete.
+
+2026-04-08 02:20:33,204 - [POLYREC_V2] - INFO - ðŸ’¤ Sleeping 1 hour before next cycle...

@@ -1,0 +1,5 @@
+﻿Help on function __init__ in module py_clob_client.clob_types:
+
+__init__(self, api_key: str, api_secret: str, api_passphrase: str) -> None
+    Initialize self.  See help(type(self)) for accurate signature.
+

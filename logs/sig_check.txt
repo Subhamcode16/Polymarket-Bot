@@ -1,0 +1,4 @@
+﻿(self, params: py_clob_client.clob_types.BalanceAllowanceParams = None)
+(self, params: py_clob_client.clob_types.BalanceAllowanceParams = None)
+---
+AssetType values: ['COLLATERAL', 'CONDITIONAL']
