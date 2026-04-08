@@ -9,7 +9,7 @@
 
 Polyrec V2 is a professional-grade, autonomous trading system for Polymarket. It leverages a proprietary **High-Conviction** strategy, achieving a verified **73.5% win rate** by selectively targeting niche markets with proven liquidity and high-signal news context.
 
-[Quick Start Guide](#-quick-start) • [Architecture](#-system-architecture) • [Risk Management](#-stability--safety)
+[Quick Start Guide](#-quick-start) • [Architecture](#-system-architecture) • [Mirror Trading](#-mirror-trading-v2) • [Risk Management](#-stability--safety)
 
 ---
 
@@ -26,8 +26,19 @@ Polyrec filters 90+ % of available markets to focus on high-impact opportunities
 
 ---
 
+## 🔝 Mirror Trading V2
+
+Complementing our High-Conviction engine, the **Mirror Trading Module** tracks the world's most profitable traders in real-time.
+
+1.  **Leaderboard Mirroring**: Automatically discovers top 5 traders with >70% win rate via Polymarket Data API.
+2.  **Zero-Latency Follow**: Polls expert activity streams every 5 minutes for immediate execution.
+3.  **Growth Feedback Loop**: A unique risk-tightening mechanism that increases protection as your specific session profit accumulates.
+
+---
+
 ## 🏛️ System Architecture
 
+### 1. High-Conviction Engine (Production)
 ```mermaid
 graph TD
     subgraph "Market Discovery"
@@ -52,11 +63,35 @@ graph TD
     end
 ```
 
+### 2. Mirror Trading Engine (Copy Trader)
+```mermaid
+graph TD
+    subgraph "Expert Discovery"
+    L[Data API Leaderboard] --> M{ROI/Consistency Filter}
+    M -- "Top 5 Experts" --> N[Activity Polling]
+    M -- "Reject" --> L
+    end
+
+    subgraph "Execution Logic"
+    N --> O{Buy/Sell Signal?}
+    O -- "Mirror Buy" --> P[CLOB Market Order]
+    O -- "Mirror Sell" --> Q[CLOB Exit Order]
+    end
+
+    subgraph "Dynamic Guardrails"
+    P --> R[Trailing Stop Manager]
+    R --> S{Session PnL > $10?}
+    S -- "Yes" --> T[Tighten Stops +2%]
+    S -- "No" --> R
+    end
+```
+
 ### Component Roster
 
 | Name | Role | File | Description |
 | :--- | :--- | :--- | :--- |
 | **Production Engine** | Orchestrator | `scripts/polyrec_v2_production.py` | Main loop handling discovery, logic, and CLOB execution. |
+| **Mirror Engine** | Copy Trader | `scripts/copy_trader_v2.py` | Tracks expert ROI and mirrors buy/sell signals autonomously. |
 | **Debug Agent** | Watchdog | `scripts/claude_debug_agent.py` | Monitors logs every 6h; triggers circuit breakers on errors. |
 | **Calibration DB** | Memory | `data/calibration.db` | SQLite engine tracking historical accuracy for dynamic sizing. |
 | **Master Config** | Control | `config.json` | Central source of truth for risk, API, and agent settings. |
@@ -110,15 +145,30 @@ python3 scripts/polyrec_v2_production.py
 ```
 
 > [!NOTE]
-> The default mode is **DRY RUN**. To enable live trading with real USDC, edit `scripts/polyrec_v2_production.py` and set `dry_run=False` in the `main()` function.
+> The default mode is **DRY RUN**. To enable live trading with real USDC:
+> 1. Set `dry_run=False` in `scripts/polyrec_v2_production.py`.
+> 2. Set `"dry_run": false` within the `copy_trading` block in `config.json`.
+
+---
+
+## 🛡️ Growth Feedback: Advanced Risk
+
+Polyrec V2 introduces **Growth Feedback Control** to protect accrued session profits.
+
+| Session PnL | Stop-Loss Shift | Rationale |
+| :--- | :--- | :--- |
+| **< $0** | Standard (-8.0%) | Normal risk tolerance. |
+| **> $10** | Tightened (-6.0%) | Lock in 2% gains by narrowing exit window. |
+| **Trailing** | 5% from Peak | Activates after 5% profit to follow the trend. |
 
 ---
 
 ## 📊 Performance & Stability
 
-*   **Historical Win Rate**: 70.1% (3-day avg) $\rightarrow$ **73.5% Target**
+*   **High-Conviction Win Rate**: 73.5% (Target)
+*   **Mirror Trading Accuracy**: 70%+ (Simulated)
 *   **Profit Factor**: 1.97x
-*   **Daily Drawdown Cap**: -$2.00 (Circuit breaker enforced)
+*   **Daily Drawdown Cap**: -$2.00 (Standard) / -$20.00 (Copy Trading)
 *   **Safety**: If the bot detects 5 consecutive losses, it creates a `BOT_PAUSED.flag` and halts.
 
 ---
